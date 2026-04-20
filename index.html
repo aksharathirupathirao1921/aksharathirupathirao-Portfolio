@@ -198,14 +198,58 @@
         font-size: 12px;
     }
 }
+        .project-section {
+    margin-top: 40px;
+}
+
+.project-card {
+    margin-top: 15px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(199, 125, 255, 0.2);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(199, 125, 255, 0.3);
+}
+
+.project-card h3 {
+    color: #c77dff;
+    margin-bottom: 10px;
+}
+        .skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.skill {
+    padding: 10px 15px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(199, 125, 255, 0.3);
+    color: #c77dff;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(199,125,255,0.1);
+}
+section {
+    margin-top: 60px;
+}
         
-        footer {
-            text-align: center;
-            padding: 20px;
-            margin-top: 40px;
-            border-top: 1px solid rgba(199, 125, 255, 0.3);
-            color: #aaa;
-        }
+ footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    border-top: 1px solid rgba(199, 125, 255, 0.3);
+    color: #aaa;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+}
     </style>
 </head>
 
@@ -214,34 +258,64 @@
     <h1>Student Portfolio</h1>
     </header>
     <main>
-        <nav class="navbar">
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-        <h2>Hi, I am Akshara Loyapalli</h2>
-       <div class="profile" id="about">
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
 
     
-    <img src="akshara.jpeg" alt="Akshara profile picture">
+   <div style="text-align:center; margin-top:20px;">
+    <h2>Hi, I'm Akshara Loyapalli 👋</h2>
+    <p>Aspiring Developer | Learner | Problem Solver</p>
+</div>
 
-   
-    <div class="profile-text">
-        <h2>About Me</h2>
+    
+    <div class="profile" id="about">
 
-        <p>
-            I am a passionate student with a strong interest in coding and photography.
-            I enjoy exploring creative and technical fields, combining logic and imagination to solve problems effectively.
-            I am highly dedicated and obedient in my work, always striving to complete tasks with accuracy and responsibility.
-            My strong communication skills help me connect easily with people, and I can quickly adapt and collaborate with individuals from diverse backgrounds.
-            I believe in continuous learning and aim to grow both personally and professionally through every opportunity I encounter.
-        </p>
+        <img src="akshara.jpeg" alt="Akshara profile picture">
+
+        <div class="profile-text">
+            <h2>About Me</h2>
+
+            <p>
+                I am a passionate student with a strong interest in coding and photography.
+                I enjoy exploring creative and technical fields, combining logic and imagination to solve problems effectively.
+                I am highly dedicated and obedient in my work, always striving to complete tasks with accuracy and responsibility.
+                My strong communication skills help me connect easily with people, and I can quickly adapt and collaborate with individuals from diverse backgrounds.
+                I believe in continuous learning and aim to grow both personally and professionally through every opportunity I encounter.
+            </p>
+        </div>
+
     </div>
 
-</div>
+    
+    <section class="project-section" id="projects">
+
+        <h2>My Projects</h2>
+
+        <div class="project-card">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                A responsive personal portfolio website built using HTML and CSS.
+                It includes sections like About Me, Education, and Contact.
+                Fully deployed using GitHub Pages.
+            </p>
+            <a href="https://aksharathirupathirao1921.github.io/aksharathirupathirao-Portfolio/" target="_blank">
+                View Live Project
+            </a>
+        </div>
+
+    </section>
+        
+    <section>
+        <h2>Education</h2>
+
         <table id="education">
             <tr>
                 <th>Education</th>
@@ -250,31 +324,57 @@
                 <th>Grade</th>
             </tr>
             <tr>
-                <td>Btech(pursuing)</td>
-                <td>Geethanjali College Of Engineering And Technology,cheeryal </td>
+                <td>Btech (pursuing)</td>
+                <td>Geethanjali College Of Engineering And Technology</td>
                 <td>2025-2029</td>
-                <td>8.89(current)</td>
+                <td>8.89</td>
             </tr>
             <tr>
                 <td>Intermediate</td>
-                <td>Narayana Junior College,bachupally</td>
+                <td>Narayana Junior College</td>
                 <td>2023-2025</td>
                 <td>98.7%</td>
             </tr>
             <tr>
-                <td>Class x</td>
-                <td>Shantiniketan Vidhyalaya,Kamareddy</td>
+                <td>Class X</td>
+                <td>Shantiniketan Vidhyalaya</td>
                 <td>2022-2023</td>
-                <td>10CGPA</td>
+                <td>10 CGPA</td>
             </tr>
         </table>
-        <ul id="contact">
+    </section>
+        
+    <section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill">C Language</div>
+        <div class="skill">HTML</div>
+        <div class="skill">Python (Basic)</div>
+        <div class="skill">DSA (Learning)</div>
+    </div>
+</section>   
+        
+    <section id="contact">
+        <h2>Contact</h2>
+
+        <ul>
             <li>Email: aksharathirupathirao1910@gmail.com</li>
-            <li>Contact:6304112316</li>
-            <li>Linkedin: <a href="https://www.linkedin.com/in/akshara-thirupathi-rao-b85294386">click here</a></li>
+            <li>Contact: 6304112316</li>
+            <li>
+                LinkedIn:
+                <a href="https://www.linkedin.com/in/akshara-thirupathi-rao-b85294386">
+                    click here
+                </a>
+            </li>
         </ul>
-    </main>
-    <footer>Any queries, DM</footer>
+    </section>
+
+</main>
+    <footer>
+    <p>© 2026 Akshara Loyapalli</p>
+    <p>Student Portfolio | Built using HTML & CSS</p>
+</footer>
 </body>
 
 </html>
