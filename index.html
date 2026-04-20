@@ -174,7 +174,31 @@
             color: #ffffff;
             text-shadow: 0 0 8px #c77dff;
         }
+    @media (max-width: 768px) {
 
+    .profile {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-text {
+        text-align: center;
+    }
+
+    .profile img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
         /* Footer */
         footer {
             text-align: center;
@@ -188,27 +212,25 @@
 
 <body>
     <header>
-        <h1>Student Portfolio</h1>
-        <hr>
+    <h1>Student Portfolio</h1>
+    <h3>Hi, I am Akshara Loyapalli</h3>
     </header>
     <main>
         <nav class="navbar">
             <ul>
                 <li><a href="#">Home</a></li>
-                <li><a href="#intro">Intro</a></li>
+                <li><a href="#about">About</a></li>
                 <li><a href="#education">Education</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
-        <div class="profile">
+        <div class="profile" id="about">
 
-            <div class="profile-text">
-                <h2>Hi, I am Akshara Loyapalli</h2>
+    <div class="profile-text">
+        <h2>About Me</h2>
 
-                <b id="intro">Intro</b>
-
-                <p>
-                    I am a passionate student with a strong interest in coding, photography, and editing.
+        <p>
+            I am a passionate student with a strong interest in coding and photography.
                     I enjoy exploring creative and technical fields, combining logic and imagination to solve problems
                     effectively.
                     I am highly dedicated and obedient in my work, always striving to complete tasks with accuracy and
@@ -217,13 +239,13 @@
                     collaborate
                     with individuals from diverse backgrounds. I believe in continuous learning and aim to grow both
                     personally and professionally through every opportunity I encounter.
-                </p>
-            </div>
+        </p>
+    </div>
 
-            <img src="akshara.jpeg" alt="Akshara profile picture">
+    <img src="akshara.jpeg" alt="Akshara profile picture">
 
-        </div>
-        <table id="education" class="Education Table">
+</div>
+        <table id="education">
             <tr>
                 <th>Education</th>
                 <th>Institute Name</th>
